@@ -1,8 +1,8 @@
 # Paperbloom Keep — a roguelike deckbuilder
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--roguelike--deckbuilder--game-2e7d32)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
-[![prize](https://img.shields.io/badge/prize-%24100%20USDC-f9a825)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
-[![plays offline](https://img.shields.io/badge/plays-offline%20in%20Chrome-1565c0)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/shayn1825/best-roguelike-deckbuilder-game-20261212-1600/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/shayn1825/best-roguelike-deckbuilder-game-20261212-1600/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 
 A complete roguelike deckbuilder in a folded-paper garden. You are the Paper
 Crane; the Unfolded King waits at the top of 8 floors of branching rooms.
